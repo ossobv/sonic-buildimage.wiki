@@ -11,8 +11,20 @@ git checkout --recursive BRANCH
 # check rules/config
 make init
 make configure PLATFORM=broadcom  # takes a long time and uses quite some mem/disk
-make all
+make target/sonic-broadcom.bin
 ```
+
+This produces a 1.5GB `target/sonic-broadcom.bin`.
+
+## Building the image with debug symbols
+
+See building the image. We also want `INSTALL_DEBUG_TOOLS = y` which installs gdb _inside_ the dockers, and installs one or more dbg/dbgsym package that is relevant to the docker image.
+
+Do not set `SONIC_DEBUGGING_ON = y`, because the resulting `nostrip` causes `dbgsym` packages to _not_ get built: #19
+
+This produces a 3.5GB `target/sonic-broadcom.bin`.
+
+Note that the `target/` dir might not be refreshed. Clean it before a new build to get proper changed compile options. Additionally we would like to take all the `*.deb` in there and put it in a snapshot in an apt-repository, so that the `dbgsym` files are available. And so we can `Pin` the versions to the SONiC-built packages.
 
 ## Using the image
 
