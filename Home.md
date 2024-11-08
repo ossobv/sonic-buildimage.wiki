@@ -20,7 +20,7 @@ This produces a 1.5GB `target/sonic-broadcom.bin`.
 
 See building the image. We also want `INSTALL_DEBUG_TOOLS = y` which installs gdb _inside_ the dockers, and installs one or more dbg/dbgsym package that is relevant to the docker image.
 
-Do not set `SONIC_DEBUGGING_ON = y`, because the resulting `nostrip` causes `dbgsym` packages to _not_ get built: #19
+Do not set `SONIC_DEBUGGING_ON = y`, because the resulting `nostrip` causes `dbgsym` packages to _not_ get built: [bug #19](https://github.com/ossobv/sonic-buildimage/issues/19)
 
 This produces a 3.5GB `target/sonic-broadcom.bin`.
 
