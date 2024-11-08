@@ -1,18 +1,25 @@
-Cosmetic?
+## Major runtime issues
+
+| local | upstream | PR | component | summary | fix |
+|------:|---------:|---:|:----------|:--------|:----|
+| [#6](https://github.com/ossobv/sonic-buildimage/issues/6) | - | - | broadcom | orchagent SIGABRTs and no Ethernet devices are reported (and syncd fails too) | fixed by reverting [ffb9bc0](https://github.com/sonic-net/sonic-buildimage/commit/ffb9bc0212803f94487b7a6b43b4658aac81d045) + [433d039](https://github.com/sonic-net/sonic-buildimage/commit/433d039a4ff87b038bde293c1083b9e5a8e570d0) |
+| [#4](https://github.com/ossobv/sonic-buildimage/issues/4) | [#18237](https://github.com/sonic-net/sonic-buildimage/issues/18237) | - | broadcom | orchagent SIGABRTs after subinterfaces are created | fixed by editing `td3-as7326-48x25G+8x100G.config.bcm`; alt. fix is patching orchagent code
+
+## Minor runtime issues
 
 | local | upstream | PR | component | summary |
 |------:|---------:|---:|:----------|:--------|
-| [#2](https://github.com/ossobv/sonic-buildimage/issues/2) | [#20579](https://github.com/sonic-net/sonic-buildimage/issues/20579) | [#20404](https://github.com/sonic-net/sonic-buildimage/pull/20404) | system | /etc/hosts regulary updated with identical records #20579
+| [#2](https://github.com/ossobv/sonic-buildimage/issues/2) | [#20579](https://github.com/sonic-net/sonic-buildimage/issues/20579) | [#20740](https://github.com/sonic-net/sonic-buildimage/pull/20740) | system | /etc/hosts regulary updated with identical records #20579
 | [#17](https://github.com/ossobv/sonic-buildimage/issues/17) | [#20636](https://github.com/sonic-net/sonic-buildimage/issues/20636) | [#20726](https://github.com/sonic-net/sonic-buildimage/pull/20726) | docker-database | Syntax of the line program:redisprogram:redis_bmp#012 in processes file is incorrect #20636
 
-Minor build issues?
+## Minor build issues
 
 | local | upstream | PR | component | summary |
 |------:|---------:|---:|:----------|:--------|
 | [#18](https://github.com/ossobv/sonic-buildimage/issues/18) | - | [#20452](https://github.com/sonic-net/sonic-buildimage/pull/20452) | build | Fix bookworm reproducible build permission issue #20452
 | [#19](https://github.com/ossobv/sonic-buildimage/issues/19) | [#5982](https://github.com/sonic-net/sonic-buildimage/issues/5982) | - | build | compile failed when enable SONIC_DEBUGGING_ON or SONIC_PROFILING_ON #5982
 
-Interesting other PRs?
+## Interesting other PRs to look into
 
 - https://github.com/SovereignCloudStack/sonic-buildimage/pull/1 "Fix/scs 459" (LED fixes for AS7326-56X)
 - https://github.com/SovereignCloudStack/sonic-buildimage/pull/4 "Port open PRs .. for edge-core .. AS7326-56X"
