@@ -12,6 +12,12 @@
 | [#2](https://github.com/ossobv/sonic-buildimage/issues/2) | [#20579](https://github.com/sonic-net/sonic-buildimage/issues/20579) | [#20740](https://github.com/sonic-net/sonic-buildimage/pull/20740) | system | /etc/hosts regulary updated with identical records #20579
 | [#17](https://github.com/ossobv/sonic-buildimage/issues/17) | [#20636](https://github.com/sonic-net/sonic-buildimage/issues/20636) | [#20726](https://github.com/sonic-net/sonic-buildimage/pull/20726) | docker-database | Syntax of the line program:redisprogram:redis_bmp#012 in processes file is incorrect #20636
 
+## Major build issues
+
+| local | upstream | PR | component | summary |
+|------:|---------:|---:|:----------|:--------|
+| [#22](https://github.com/ossobv/sonic-buildimage/issues/22) | [#20755](https://github.com/sonic-net/sonic-buildimage/issues/20755) | - | sonic hosted files | Concerns over sonicstorage.blob.core.windows.net downtime #20755
+
 ## Minor build issues
 
 | local | upstream | PR | component | summary |
