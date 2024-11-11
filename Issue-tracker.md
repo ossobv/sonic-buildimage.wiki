@@ -26,6 +26,18 @@
 | [#19](https://github.com/ossobv/sonic-buildimage/issues/19) | [#5982](https://github.com/sonic-net/sonic-buildimage/issues/5982) | - | build | compile failed when enable SONIC_DEBUGGING_ON or SONIC_PROFILING_ON #5982
 | [#23](https://github.com/ossobv/sonic-buildimage/issues/23) | [#20757](https://github.com/sonic-net/sonic-buildimage/issues/20757) | - | rdb-cli | redis-cli build broken on Debian/Bookworm (librdb use-after-free) #20757
 
+## Orchagent, syncd and other SAI/broadcom related issues
+
+May or may not be relevant / affect us
+
+- https://github.com/sonic-net/sonic-buildimage/issues/20725 - Orchagent exiting due to unsupported SAI_*_ATTR_SELECTIVE_COUNTER_LIST attr #20725
+- https://github.com/sonic-net/sonic-buildimage/issues/20687 - Accton AS7312-54-XS broken. Regression? #20687
+- https://github.com/sonic-net/sonic-buildimage/issues/20643 - syncd Container Abnormal Exit During Boot-Up on M2-W6940-64OC with Tomahawk 5 Chip Compatibility #20643
+- https://github.com/sonic-net/sonic-buildimage/issues/20282 - Very slow but steady increase in memory usage for orchagent #20282
+- https://github.com/sonic-net/sonic-buildimage/issues/20087 - Interface is not coming up in the kernel after reboot (AS7326) #20087
+- https://github.com/sonic-net/sonic-buildimage/issues/19253 - [Seastone2] no interfaces are shown #19253
+- https://github.com/sonic-net/sonic-buildimage/issues/18012 - [master] Orchagent exits abruptly, Syncd coredumps repeatedly on bootup #18012
+
 ## Interesting other PRs to look into
 
 - https://github.com/SovereignCloudStack/sonic-buildimage/pull/1 "Fix/scs 459" (LED fixes for AS7326-56X)
