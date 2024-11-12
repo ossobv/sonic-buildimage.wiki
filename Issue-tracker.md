@@ -24,7 +24,7 @@
 |------:|---------:|---:|:----------|:--------|
 | [#18](https://github.com/ossobv/sonic-buildimage/issues/18) | - | [#20452](https://github.com/sonic-net/sonic-buildimage/pull/20452) | build | Fix bookworm reproducible build permission issue #20452
 | [#19](https://github.com/ossobv/sonic-buildimage/issues/19) | [#5982](https://github.com/sonic-net/sonic-buildimage/issues/5982) | - | build | compile failed when enable SONIC_DEBUGGING_ON or SONIC_PROFILING_ON #5982
-| [#23](https://github.com/ossobv/sonic-buildimage/issues/23) | [#20757](https://github.com/sonic-net/sonic-buildimage/issues/20757) | - | rdb-cli | redis-cli build broken on Debian/Bookworm (librdb use-after-free) #20757
+| [#23](https://github.com/ossobv/sonic-buildimage/issues/23) | [#20757](https://github.com/sonic-net/sonic-buildimage/issues/20757) | [#20759](https://github.com/sonic-net/sonic-buildimage/pull/20759) | rdb-cli | redis-cli build broken on Debian/Bookworm (librdb use-after-free) #20757
 | [#24](https://github.com/ossobv/sonic-buildimage/issues/24) | [#20772](https://github.com/sonic-net/sonic-buildimage/issues/20772) | [#20773](https://github.com/sonic-net/sonic-buildimage/pull/20773) | build | [build] The build process leaves stray tmp.XXXXXX dirs in ./dpkg dir #20772
 
 ## Orchagent, syncd and other SAI/broadcom related issues
