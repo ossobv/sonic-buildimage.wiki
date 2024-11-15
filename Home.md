@@ -90,3 +90,4 @@ config save
 ```
 _The `l3` preset is layer3 switch/router. There are other presets, like `t1` and `l2`._
 
+But, to really wipe the config (`load` only appends/overwrites) you do a `config replace /etc/sonic/config_db.json`. However, this can be hard if you're testing multiple images. See: https://github.com/ossobv/sonic-buildimage/issues/32 ("tips: Working around 'config replace' madness")
