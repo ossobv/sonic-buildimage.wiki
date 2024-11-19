@@ -13,6 +13,7 @@ make init
 make configure PLATFORM=broadcom  # takes a long time and uses quite some mem/disk
 make target/sonic-broadcom.bin
 ```
+_BEWARE: You need plenty of disk and memory. And Docker with overlayfs (not ZFS) for a couple of build tricks._
 
 This produces a 1.5GB `target/sonic-broadcom.bin`.
 
@@ -75,6 +76,9 @@ sonic-installer install http://10.xx.xx.xx/sonic/sonic-broadcom-202405-osso.0-di
 sonic-installer list
 sonic-installer set-default ...
 ```
+
+## Configuring/testing
+
 ### Wipe/reset config
 ```
 # broadcom spine
@@ -91,3 +95,45 @@ config save
 _The `l3` preset is layer3 switch/router. There are other presets, like `t1` and `l2`._
 
 But, to really wipe the config (`load` only appends/overwrites) you do a `config replace /etc/sonic/config_db.json`. However, this can be hard if you're testing multiple images. See: https://github.com/ossobv/sonic-buildimage/issues/32 ("tips: Working around 'config replace' madness")
+
+### Versions
+
+Spine:
+```console
+root@spine2:0:~# printf '%s\n' 'bsv' 'show unit' 'ver' | xargs -d\\n -n1 bcmcmd -t 1 | grep '^[A-Z]'
+BRCM SAI ver: [11.2.13.1], OCP SAI ver: [1.14.0], SDK ver: [sdk-6.5.30-SP4]
+Unit 0 chip BCM56980_B0 (current)
+Broadcom Command Monitor: Copyright (c) 1998-2024 Broadcom
+Release: sdk-6.5.30-SP4 built 20241016 (Wed Oct 16 13:33:02 2024)
+From root@7ec56acb7b44:/__w/1/s/output/x86-xgsall-deb/xgs-sdk-src/hsdk-all-6.5.30
+Platform: X86
+OS: Unix (Posix)
+```
+Leaf:
+```console
+root@leaf1:0:~# printf '%s\n' 'bsv' 'show unit' 'ver' | xargs -d\\n -n1 bcmcmd -t 1 | grep '^[A-Z]'
+BRCM SAI ver: [11.2.13.1], OCP SAI ver: [1.14.0], SDK ver: [sdk-6.5.30-SP4], CANCUN ver: [06.04.01]
+Unit 0 chip BCM56873_A0 (current)
+Broadcom Command Monitor: Copyright (c) 1998-2024 Broadcom
+Release: sdk-6.5.30-SP4 built 20241016 (Wed Oct 16 13:33:02 2024)
+From root@7ec56acb7b44:/__w/1/s/output/x86-xgsall-deb/xgs-sdk-src/hsdk-all-6.5.30
+Platform: X86
+OS: Unix (Posix)
+```
+Build version:
+```console
+root@leaf1:0:~# show version
+
+SONiC Software Version: SONiC.osso202405.0-c23a3f1a7
+SONiC OS Version: 12
+Distribution: Debian 12.8
+Kernel: 6.1.0-22-2-amd64
+Build commit: c23a3f1a7
+Build date: Mon Nov 18 15:56:07 UTC 2024
+Built by: sonic-builder@dev.osso.nl
+
+Platform: x86_64-accton_as7326_56x-r0
+HwSKU: Accton-AS7326-56X
+ASIC: broadcom
+ASIC Count: 1
+```
