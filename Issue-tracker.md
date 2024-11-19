@@ -2,7 +2,7 @@
 
 | fixed   | local | upstream | PR | component | summary | fix |
 |--------:|------:|---------:|---:|:----------|:--------|:----|
-| -       | [#6](https://github.com/ossobv/sonic-buildimage/issues/6) | - | [sonic-swss#3377](https://github.com/sonic-net/sonic-swss/pull/3377) | broadcom | orchagent SIGABRTs and no Ethernet devices are reported (and syncd fails too) | new fix: `sonic-swss#3377` -- old fix: reverting [ffb9bc0](https://github.com/sonic-net/sonic-buildimage/commit/ffb9bc0212803f94487b7a6b43b4658aac81d045) + [433d039](https://github.com/sonic-net/sonic-buildimage/commit/433d039a4ff87b038bde293c1083b9e5a8e570d0) |
+| -       | [#6](https://github.com/ossobv/sonic-buildimage/issues/6) | [#20725](https://github.com/sonic-net/sonic-buildimage/issues/20725)(2) | [sonic-swss#3377](https://github.com/sonic-net/sonic-swss/pull/3377)(1) | broadcom | orchagent SIGABRTs and no Ethernet devices are reported (and syncd fails too) | new fix: `sonic-swss#3377` -- old fix: reverting [ffb9bc0](https://github.com/sonic-net/sonic-buildimage/commit/ffb9bc0212803f94487b7a6b43b4658aac81d045) + [433d039](https://github.com/sonic-net/sonic-buildimage/commit/433d039a4ff87b038bde293c1083b9e5a8e570d0) -- fix for master waits for 20725 |
 | -       | [#4](https://github.com/ossobv/sonic-buildimage/issues/4) | [#18237](https://github.com/sonic-net/sonic-buildimage/issues/18237) | - | broadcom | orchagent SIGABRTs after subinterfaces are created | fixed by editing `td3-as7326-48x25G+8x100G.config.bcm`; alt. fix is patching orchagent code
 
 ## Minor runtime issues
