@@ -1,11 +1,10 @@
 ## Major runtime issues
 
-| fixed   | local | upstream | PR | component | summary | fix |
-|--------:|------:|---------:|---:|:----------|:--------|:----|
-| -       | [#40](https://github.com/ossobv/sonic-buildimage/issues/40) | - | - | broadcom | syncd fails on Trident 3 | poor hwsku/platform/bcm/port_config
-| -       | - | [#20837](https://github.com/sonic-net/sonic-buildimage/issues/20837) | [sonic-swss#3377](https://github.com/sonic-net/sonic-swss/pull/3377) | broadcom | orchagent fails on Tomahawk 3 | [orchagent/syncd] Adding Loopback0 IP causes orchagent/syncd crash/dump on Accton-AS9716-32D Tomahawk 3 #20837
-| -       | [#39](https://github.com/ossobv/sonic-buildimage/issues/39) | [#20725](https://github.com/sonic-net/sonic-buildimage/issues/20725) | - | broadcom | [master] syncd/orchagent dump at boot, no Ethernet devices are reported | old fix for master: reverting [ffb9bc0](https://github.com/sonic-net/sonic-buildimage/commit/ffb9bc0212803f94487b7a6b43b4658aac81d045) + [433d039](https://github.com/sonic-net/sonic-buildimage/commit/433d039a4ff87b038bde293c1083b9e5a8e570d0)
-| -       | [#4](https://github.com/ossobv/sonic-buildimage/issues/4) | [#18237](https://github.com/sonic-net/sonic-buildimage/issues/18237) | - | broadcom | orchagent SIGABRTs after subinterfaces are created | fixed by editing `td3-as7326-48x25G+8x100G.config.bcm`; alt. fix is patching orchagent code ; see also #40
+| fixed   | local | upstream | PR | component | summary |
+|--------:|------:|---------:|---:|:----------|:--------|
+| -       | [#4](https://github.com/ossobv/sonic-buildimage/issues/4) | [#18237](https://github.com/sonic-net/sonic-buildimage/issues/18237) | - | broadcom | orchagent SIGABRTs after subinterfaces are created ; fix is editing `td3-as7326-48x25G+8x100G.config.bcm`; alt. fix is patching orchagent code ; see also #40
+| -       | [#40](https://github.com/ossobv/sonic-buildimage/issues/40) | - | - | broadcom | syncd fails on Trident 3 because of poor hwsku, platform, bcm, port_config
+| -       | - | [#20837](https://github.com/sonic-net/sonic-buildimage/issues/20837) | [sonic-swss#3377](https://github.com/sonic-net/sonic-swss/pull/3377) | broadcom | [orchagent/syncd] Adding Loopback0 IP causes orchagent/syncd crash/dump on Accton-AS9716-32D Tomahawk 3 #20837
 
 ## Minor runtime issues
 
@@ -13,6 +12,7 @@
 |--------:|------:|---------:|---:|:----------|:--------|
 | -       | [#2](https://github.com/ossobv/sonic-buildimage/issues/2) | [#20579](https://github.com/sonic-net/sonic-buildimage/issues/20579) | [#20740](https://github.com/sonic-net/sonic-buildimage/pull/20740) | system | /etc/hosts regulary updated with identical records #20579
 | -       | [#17](https://github.com/ossobv/sonic-buildimage/issues/17) | [#20636](https://github.com/sonic-net/sonic-buildimage/issues/20636) | [#20726](https://github.com/sonic-net/sonic-buildimage/pull/20726) | docker-database | Syntax of the line program:redisprogram:redis_bmp#012 in processes file is incorrect #20636
+| -       | [#39](https://github.com/ossobv/sonic-buildimage/issues/39) | [#20725](https://github.com/sonic-net/sonic-buildimage/issues/20725) | - | broadcom | [master only!] syncd/orchagent dump at boot ; old fix for master: reverting [ffb9bc0](https://github.com/sonic-net/sonic-buildimage/commit/ffb9bc0212803f94487b7a6b43b4658aac81d045) + [433d039](https://github.com/sonic-net/sonic-buildimage/commit/433d039a4ff87b038bde293c1083b9e5a8e570d0)
 
 ## Minor runtime improvements
 
