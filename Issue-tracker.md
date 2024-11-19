@@ -2,7 +2,7 @@
 
 | local | upstream | PR | component | summary | fix |
 |------:|---------:|---:|:----------|:--------|:----|
-| [#6](https://github.com/ossobv/sonic-buildimage/issues/6) | - | - | broadcom | orchagent SIGABRTs and no Ethernet devices are reported (and syncd fails too) | fixed by reverting [ffb9bc0](https://github.com/sonic-net/sonic-buildimage/commit/ffb9bc0212803f94487b7a6b43b4658aac81d045) + [433d039](https://github.com/sonic-net/sonic-buildimage/commit/433d039a4ff87b038bde293c1083b9e5a8e570d0) |
+| [#6](https://github.com/ossobv/sonic-buildimage/issues/6) | - | [sonic-swss#3377](https://github.com/sonic-net/sonic-swss/pull/3377) | broadcom | orchagent SIGABRTs and no Ethernet devices are reported (and syncd fails too) | fixed by reverting [ffb9bc0](https://github.com/sonic-net/sonic-buildimage/commit/ffb9bc0212803f94487b7a6b43b4658aac81d045) + [433d039](https://github.com/sonic-net/sonic-buildimage/commit/433d039a4ff87b038bde293c1083b9e5a8e570d0) |
 | [#4](https://github.com/ossobv/sonic-buildimage/issues/4) | [#18237](https://github.com/sonic-net/sonic-buildimage/issues/18237) | - | broadcom | orchagent SIGABRTs after subinterfaces are created | fixed by editing `td3-as7326-48x25G+8x100G.config.bcm`; alt. fix is patching orchagent code
 
 ## Minor runtime issues
@@ -11,6 +11,12 @@
 |------:|---------:|---:|:----------|:--------|
 | [#2](https://github.com/ossobv/sonic-buildimage/issues/2) | [#20579](https://github.com/sonic-net/sonic-buildimage/issues/20579) | [#20740](https://github.com/sonic-net/sonic-buildimage/pull/20740) | system | /etc/hosts regulary updated with identical records #20579
 | [#17](https://github.com/ossobv/sonic-buildimage/issues/17) | [#20636](https://github.com/sonic-net/sonic-buildimage/issues/20636) | [#20726](https://github.com/sonic-net/sonic-buildimage/pull/20726) | docker-database | Syntax of the line program:redisprogram:redis_bmp#012 in processes file is incorrect #20636
+
+## Minor runtime improvements
+
+| local | upstream | PR | component | summary |
+|------:|---------:|---:|:----------|:--------|
+| -     | -        | [sonic-utilities#3621](https://github.com/sonic-net/sonic-utilities/pull/3621) | show version | [broadcom] Add broadcom ASIC info to "show version" click command #3621
 
 ## Major build issues
 
