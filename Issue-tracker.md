@@ -6,7 +6,7 @@
 |------:|---------:|---:|:----------|:--------|
 | [#4](https://github.com/ossobv/sonic-buildimage/issues/4) | [#18237](https://github.com/sonic-net/sonic-buildimage/issues/18237) | - | broadcom | orchagent SIGABRTs after subinterfaces are created ; fix is editing `td3-as7326-48x25G+8x100G.config.bcm`; alt. fix is patching orchagent code ; see also #40
 | [#40](https://github.com/ossobv/sonic-buildimage/issues/40) | - | - | broadcom | syncd fails on Trident 3 because of poor hwsku, platform, bcm, port_config
-| [#40](https://github.com/ossobv/sonic-buildimage/issues/50) | [#20837](https://github.com/sonic-net/sonic-buildimage/issues/20837) | [sonic-swss#3377](https://github.com/sonic-net/sonic-swss/pull/3377) | broadcom | [orchagent/syncd] Adding Loopback0 IP causes orchagent/syncd crash/dump on Accton-AS9716-32D Tomahawk 3 #20837
+| [#50](https://github.com/ossobv/sonic-buildimage/issues/50) | [#20837](https://github.com/sonic-net/sonic-buildimage/issues/20837) | [sonic-swss#3377](https://github.com/sonic-net/sonic-swss/pull/3377) | broadcom | [orchagent/syncd] Adding Loopback0 IP causes orchagent/syncd crash/dump on Accton-AS9716-32D Tomahawk 3 #20837
 
 ## Minor runtime issues
 
