@@ -25,7 +25,7 @@
 
 | local | upstream | PR | component | summary |
 |------:|---------:|---:|:----------|:--------|
-| [#22](https://github.com/ossobv/sonic-buildimage/issues/22) | [#20755](https://github.com/sonic-net/sonic-buildimage/issues/20755) | -     | - | sonic hosted files | Concerns over sonicstorage.blob.core.windows.net downtime #20755
+| [#22](https://github.com/ossobv/sonic-buildimage/issues/22) | [#20755](https://github.com/sonic-net/sonic-buildimage/issues/20755) | -     | sonic hosted files | Concerns over sonicstorage.blob.core.windows.net downtime #20755
 
 ## Minor build issues
 
